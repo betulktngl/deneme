@@ -1,0 +1,128 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f8fafc;
+  font-family: system-ui, sans-serif;
+}
+
+.sahne {
+  position: relative;
+  width: 320px;
+  height: 280px;
+  background: #ffffff;
+  border: 2px solid #e2e8f0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.zemin {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 56px;
+  height: 4px;
+  background: #0f172a;
+}
+
+.cop-adam {
+  position: absolute;
+  left: 50%;
+  bottom: 60px;
+  width: 60px;
+  height: 100px;
+  transform: translateX(-50%);
+}
+
+.cop-adam.zipliyor {
+  animation: zipla 0.55s ease-out;
+}
+
+.kafa {
+  width: 24px;
+  height: 24px;
+  border: 3px solid #0f172a;
+  border-radius: 50%;
+  margin: 0 auto;
+  background: #ffffff;
+}
+
+.govde {
+  width: 3px;
+  height: 36px;
+  background: #0f172a;
+  margin: 0 auto;
+}
+
+.kol {
+  position: absolute;
+  top: 30px;
+  width: 22px;
+  height: 3px;
+  background: #0f172a;
+}
+
+.sol-kol {
+  left: 8px;
+  transform: rotate(-25deg);
+}
+
+.sag-kol {
+  right: 8px;
+  transform: rotate(25deg);
+}
+
+.bacak {
+  position: absolute;
+  top: 60px;
+  width: 3px;
+  height: 34px;
+  background: #0f172a;
+}
+
+.sol-bacak {
+  left: 22px;
+  transform: rotate(15deg);
+}
+
+.sag-bacak {
+  right: 22px;
+  transform: rotate(-15deg);
+}
+
+button {
+  position: absolute;
+  left: 50%;
+  bottom: 14px;
+  transform: translateX(-50%);
+  padding: 8px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+@keyframes zipla {
+  0% {
+    transform: translateX(-50%) translateY(0);
+  }
+  45% {
+    transform: translateX(-50%) translateY(-85px);
+  }
+  100% {
+    transform: translateX(-50%) translateY(0);
+  }
+}
