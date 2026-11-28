@@ -1,26 +1,36 @@
 <!DOCTYPE html>
 <html lang="tr">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Zıplayan Çöp Adam</title>
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zıplayan Çöp Adam Oyunu</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="sahne">
-    <div id="copAdam" class="cop-adam" aria-label="Çöp adam">
-      <div class="kafa"></div>
-      <div class="govde"></div>
-      <div class="kol sol-kol"></div>
-      <div class="kol sag-kol"></div>
-      <div class="bacak sol-bacak"></div>
-      <div class="bacak sag-bacak"></div>
+
+  <div class="oyun-kapsayici">
+    <div class="ust-bilgi">
+      <span>Skor: <strong id="skor">0</strong></span>
+      <span class="ipucu">Zıplamak için: <strong>Space</strong> veya <strong>Tıkla</strong></span>
     </div>
 
-    <div class="zemin"></div>
+    <div id="oyun-alani">
+      <div id="cop-adam">
+        <div class="kafa"></div>
+        <div class="govde"></div>
+        <div class="kol-sol"></div>
+        <div class="kol-sag"></div>
+        <div class="bacak-sol"></div>
+        <div class="bacak-sag"></div>
+      </div>
 
-    <button type="button" id="ziplaButonu">Zıpla</button>
-  </main>
+      <div id="oyun-bitti" class="gizli">
+        <h2>Oyun Bitti!</h2>
+        <p>Skorun: <span id="son-skor">0</span></p>
+        <button id="tekrar-btn">Tekrar Oyna</button>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
