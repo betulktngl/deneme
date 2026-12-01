@@ -16,7 +16,7 @@ function zipla() {
 
   let yukseklik = 0;
   const yukari = setInterval(() => {
-    if (yukseklik >= 125) {
+    if (yukseklik >= 100) {
       clearInterval(yukari);
       const asagi = setInterval(() => {
         if (yukseklik <= 0) {
